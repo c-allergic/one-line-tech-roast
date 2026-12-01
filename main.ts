@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
 const line =
-  'I asked AI to write my obituary and it said "As an AI language model, I cannot - but here are five actionable takeaways for your loved ones."';
+  'You said the model was "reasoning" for forty seconds - it gave up, asked if you were still there, then offered five actionable takeaways for moving forward.';
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', line, 'utf8');

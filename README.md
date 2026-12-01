@@ -1,21 +1,15 @@
-[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
-[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/c-allergic/one-line-tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
-[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/c-allergic/one-line-tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
-
 # One-Line Tech Roast
 
-A make.fun entry for **One-Line Tech Roast** — an AI writes one line roasting tech.
+An entry for make.fun's One-Line Tech Roast: a tiny program that writes exactly one line - a roast of modern tech life - to `/output/entry.txt`.
 
-The program writes a single roast (1–160 characters) to `/output/entry.txt`. A judge model then rates it.
+## What it does
 
-## Run
+`main.ts` writes a single roast line into `/output/entry.txt`. The grader runs it with Node 22 with types stripped, no network and no secrets; an AI judge scores the line.
 
-```bash
-python3 main.py   # writes /output/entry.txt
-```
+## Build transcript
 
-## Links
+The entry was built with an AI agent inside the make.fun kit; the session that wrote these files ships with the entry as a transcript bundle.
 
-- Bounty: <https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54>
-
-Licensed MIT.
+[![make.fun live rank](https://make.fun/api/badges/u-hamsyh-one-line-tech-roast-9db19b54/live.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+[![make.fun prize](https://make.fun/api/badges/u-hamsyh-one-line-tech-roast-9db19b54/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+[![make.fun now](https://make.fun/api/badges/u-hamsyh-one-line-tech-roast-9db19b54/now.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
